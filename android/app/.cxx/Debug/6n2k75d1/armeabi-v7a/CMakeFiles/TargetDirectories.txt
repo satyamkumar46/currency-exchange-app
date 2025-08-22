@@ -1,0 +1,6 @@
+/Users/satyamkumar/Desktop/react-native/CurrencyConverter06/android/app/.cxx/Debug/6n2k75d1/armeabi-v7a/CMakeFiles/appmodules.dir
+/Users/satyamkumar/Desktop/react-native/CurrencyConverter06/android/app/.cxx/Debug/6n2k75d1/armeabi-v7a/CMakeFiles/edit_cache.dir
+/Users/satyamkumar/Desktop/react-native/CurrencyConverter06/android/app/.cxx/Debug/6n2k75d1/armeabi-v7a/CMakeFiles/rebuild_cache.dir
+/Users/satyamkumar/Desktop/react-native/CurrencyConverter06/android/app/.cxx/Debug/6n2k75d1/armeabi-v7a/safeareacontext_autolinked_build/CMakeFiles/react_codegen_safeareacontext.dir
+/Users/satyamkumar/Desktop/react-native/CurrencyConverter06/android/app/.cxx/Debug/6n2k75d1/armeabi-v7a/safeareacontext_autolinked_build/CMakeFiles/edit_cache.dir
+/Users/satyamkumar/Desktop/react-native/CurrencyConverter06/android/app/.cxx/Debug/6n2k75d1/armeabi-v7a/safeareacontext_autolinked_build/CMakeFiles/rebuild_cache.dir
